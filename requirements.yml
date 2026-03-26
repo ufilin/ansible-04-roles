@@ -5,10 +5,10 @@
     name: clickhouse 
   - src: git@github.com:ufilin/lighthouse-role.git
     scm: git
-    version: v1.0.0
+    version: v1.0.1
     name: lighthouse 
   - src: git@github.com:ufilin/vector-role.git
     scm: git
-    version: v1.0.0
+    version: v1.0.1
     name: vector 
 
